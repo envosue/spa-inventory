@@ -1,0 +1,7 @@
+{
+  "name": "spa-supplies",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tap-only spa supply log. Static page, serverless API, Google Sheet storage.",
+  "engines": { "node": ">=18" }
+}

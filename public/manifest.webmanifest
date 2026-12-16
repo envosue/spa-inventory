@@ -1,0 +1,12 @@
+{
+  "name": "Spa supplies",
+  "short_name": "Supplies",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f2f5fb",
+  "theme_color": "#1f66c7",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
